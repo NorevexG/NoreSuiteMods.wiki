@@ -53,3 +53,28 @@ NoreStages has optional support for:
 - NoreQuest
 
 The mod can still run without these optional dependencies.
+
+## Datapack Structure
+
+NoreStages is configured through datapacks.
+
+A basic datapack structure looks like this:
+```text
+<your_pack>/
+  pack.mcmeta
+  data/
+    <namespace>/
+      norestages/
+        stages/
+        entity_stats/
+        restrictions/
+        loot_rules/
+        spawn_rules/
+        world_events/
+```
+
+`<namespace>` can be your modpack or datapack id, example `data/my_pack/norestages/entity_stats/entity_stats.json`
+
+After changing datapack files, run: 
+`/reload` reloads Minecraft datapacks.
+`/norestages reload` reloads NoreStages data from those datapacks.
