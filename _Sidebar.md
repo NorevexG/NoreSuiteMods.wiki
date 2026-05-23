@@ -1,4 +1,5 @@
 * [Home](Home)
+  * NoreSuite Wiki
 * **NoreStages**
   * [General Information](General-Information)
   * [Local Stages](Local-Stages)
