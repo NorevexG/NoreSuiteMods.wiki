@@ -5,3 +5,4 @@
   * [Global Stages](Global-Stages)
   * [Entity Stats](Entity-Stats)
   * [Commands](Commands)
+  * [Enemy Ranks](Enemy-Ranks)
